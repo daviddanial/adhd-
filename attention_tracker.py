@@ -1,3 +1,34 @@
+"""
+ATTENTION TRACKER  //  real-time focus monitor (Python computer vision)
+
+Watches you through the webcam and logs how long you actually look at the
+screen. Great for study sessions: it builds a live FOCUS TIMELINE graph, a
+focus score, streaks, distraction counts, and saves a CSV + PNG report.
+(The PNG report blanks out the camera picture: no image of your face is saved.)
+
+How it decides what "focused" means (MediaPipe Face Mesh + iris tracking):
+    - head yaw   (turned left / right)
+    - head pitch (looking down at a phone / up)
+    - eye gaze   (iris position inside the eye)
+    - eye openness (eyes closed = DROWSY)
+    - no face    (AWAY)
+A short grace period stops quick glances and blinks from counting.
+
+Install (same stack as your other CV projects):
+    pip install opencv-python numpy mediapipe==0.10.11 protobuf==4.25.3
+(This tool uses the legacy mp.solutions API, so it needs mediapipe <= 0.10.14,
+which means Python 3.12 or older. The mw_study package works with any version.)
+
+Run:
+    python attention_tracker.py
+
+Keys:
+    C  re-calibrate (look at the screen normally for ~2 seconds)
+    P  pause / resume          S  save CSV + PNG report now
+    R  reset the session       A  alert sound on / off
+    + / -  tolerance (more / less forgiving)
+    [ / ]  window size         Q or ESC  quit (auto-saves)
+"""
 import csv
 import math
 import os
@@ -672,8 +703,20 @@ def save_session(sess, canvas):
                 continue
             wr.writerow([i + 1, i * BUCKET_SEC, i * BUCKET_SEC + round(tot, 1),
                          *[round(v, 1) for v in b], round(100 * b[0] / tot, 1)])
-    cv2.imwrite(str(png_path), canvas)
+    cv2.imwrite(str(png_path), privacy_safe(canvas))
     return csv_path, png_path
+
+
+def privacy_safe(canvas):
+    """Copy of the dashboard with the camera picture blanked out, so the saved
+    report never contains an image of the person's face."""
+    report = canvas.copy()
+    report[CAM_Y:CAM_Y + CAM_H, CAM_X:CAM_X + CAM_W] = PANEL
+    cx, cy = CAM_X + CAM_W // 2, CAM_Y + CAM_H // 2
+    text(report, "CAMERA IMAGE NOT SAVED", (cx, cy), 0.8, DIM, 2, BIG, "c")
+    text(report, "(privacy: only the numbers are kept)", (cx, cy + 30),
+         0.5, DIM, 1, align="c")
+    return report
 
 
 def beep():

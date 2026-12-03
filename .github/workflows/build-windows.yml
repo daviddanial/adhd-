@@ -1,0 +1,28 @@
+# Builds the Windows app on GitHub's Windows machines - use this if your
+# build server (VPS) runs Linux, because a Windows .exe must be built on Windows.
+# Run it from the Actions tab ("Run workflow"); download the result from the
+# run's "Artifacts" section.
+name: build-windows
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Inno Setup
+        run: choco install innosetup --no-progress -y
+      - name: Build
+        shell: pwsh
+        run: packaging/windows/build_windows.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MWStudy-windows
+          path: |
+            dist/MWStudy-Setup.exe
+            dist/MWStudy/

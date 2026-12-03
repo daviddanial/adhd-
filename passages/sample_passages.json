@@ -1,0 +1,68 @@
+[
+  {
+    "id": "bridges",
+    "title": "How Suspension Bridges Carry Weight",
+    "text": "A suspension bridge can span a wide river or bay with surprisingly little material. Its secret is that it lets each part of the structure do the job it does best. Steel cables are excellent at being pulled, while concrete and steel towers are excellent at being pushed.\n\nThe two main cables are draped over tall towers and fixed at each end into huge blocks of concrete called anchorages. Thinner vertical cables, known as suspenders, hang down from the main cables and hold up the road deck. When a lorry drives across, its weight pulls down on the suspenders, which pull on the main cables. The cables carry this load to the tops of the towers, which push it straight down into their foundations, and to the anchorages, which stop the cables from sliding.\n\nThe main cables are not single steel bars. They are made by spinning thousands of thin wires back and forth across the river and then squeezing them together into one thick bundle. If a few wires fail, the others still share the load.\n\nWind is the greatest danger. In 1940 the Tacoma Narrows Bridge in the United States twisted itself apart in a moderate wind because its deck was too thin and flexible. Engineers learned that the deck must be stiff, or shaped so that air flows smoothly around it. Modern bridges are tested as scale models in wind tunnels before they are built.",
+    "questions": [
+      {
+        "question": "What holds up the road deck of a suspension bridge directly?",
+        "options": ["The anchorages", "Vertical cables called suspenders", "Concrete arches under the road", "The river bed"],
+        "answer": 2
+      },
+      {
+        "question": "Why are the main cables made from thousands of thin wires?",
+        "options": ["Thin wires are cheaper to paint", "The load is shared, so a few broken wires are not a disaster", "Thick bars cannot be bent over towers", "Thin wires do not rust"],
+        "answer": 2
+      },
+      {
+        "question": "What did engineers learn from the Tacoma Narrows Bridge?",
+        "options": ["Towers must be taller", "Anchorages must be deeper", "The deck must be stiff or shaped to let air flow smoothly", "Bridges should not cross rivers"],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "heat_islands",
+    "title": "Why Cities Are Warmer",
+    "text": "On a summer evening, the centre of a large city can be several degrees warmer than the fields just outside it. This effect is called an urban heat island, and it is strongest at night.\n\nPart of the reason is the material cities are built from. Dark roofs, roads and car parks absorb a large share of the sunlight that falls on them during the day. Brick, stone and concrete store that heat and slowly release it after sunset, keeping the air warm long into the night. In the countryside, the ground cools down much faster.\n\nPlants matter too. Trees give shade, and leaves release water vapour, which cools the air around them in the same way that sweat cools skin. Cities usually have far fewer plants, so they lose much of this natural cooling. Tall buildings close together can also trap warm air in the streets, and engines and air conditioners add waste heat of their own.\n\nHeat islands are more than an inconvenience. During heatwaves they raise the risk of heat illness, especially for older people, and they increase the demand for electricity to run fans and air conditioning. Cities are responding by planting trees, covering roofs with plants, and using lighter coloured roofs and pavements that reflect sunlight instead of absorbing it.",
+    "questions": [
+      {
+        "question": "When is the urban heat island effect usually strongest?",
+        "options": ["At midday", "At night", "In winter mornings", "During rain"],
+        "answer": 2
+      },
+      {
+        "question": "How do trees cool the air, according to the text?",
+        "options": ["By blocking the wind", "By absorbing heat into their roots", "Through shade and releasing water vapour from leaves", "By reflecting all sunlight"],
+        "answer": 3
+      },
+      {
+        "question": "Which is NOT mentioned as a way cities are responding?",
+        "options": ["Planting trees", "Green roofs", "Lighter coloured roofs and pavements", "Building taller towers"],
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "id": "bee_dance",
+    "title": "How Honeybees Share Directions",
+    "text": "When a honeybee finds a good patch of flowers, she does not keep it to herself. She flies back to the hive and tells her sisters where to go by performing a dance on the honeycomb.\n\nThe most famous form is the waggle dance. The bee runs in a straight line while shaking her body from side to side, then circles back and repeats the run, again and again. The direction of the straight run carries the message. Inside the dark hive the comb hangs vertically, so the bees use straight up as a stand-in for the direction of the sun. If the food lies directly towards the sun, the bee waggles straight up the comb. If it lies a little to the right of the sun, she waggles a little to the right of straight up.\n\nThe length of the waggle run tells the distance: the longer the run, the further away the flowers are. For food very close to the hive, the dance becomes shorter and more circular, and gives less information about direction.\n\nOther bees crowd around the dancer, following her movements and picking up the scent of the flowers from her body. Then they fly out to search. The Austrian scientist Karl von Frisch worked out the meaning of the dance in the twentieth century, and shared a Nobel Prize in 1973 for his work on animal behaviour.",
+    "questions": [
+      {
+        "question": "In the waggle dance, what does 'straight up' on the comb stand for?",
+        "options": ["North", "The direction of the sun", "The hive entrance", "The nearest flower"],
+        "answer": 2
+      },
+      {
+        "question": "What does the length of the waggle run communicate?",
+        "options": ["How much nectar there is", "The colour of the flowers", "How far away the food is", "How many bees should go"],
+        "answer": 3
+      },
+      {
+        "question": "Besides the dance, how do other bees learn about the flowers?",
+        "options": ["By tasting the dancer's wax", "By picking up the scent of the flowers from the dancer", "By hearing the dancer buzz", "By following her trail outside"],
+        "answer": 2
+      }
+    ]
+  }
+]

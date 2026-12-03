@@ -1,0 +1,15 @@
+# Participant data must never be committed (UK GDPR special category data)
+data/
+attention_logs/
+
+# Downloaded face model and trained classifiers
+models/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Local download bundles
+*.zip
