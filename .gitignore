@@ -10,6 +10,11 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
+.venv-build/
+
+# PyInstaller build output (rebuild with packaging/windows/build_windows.ps1)
+build/
+dist/
 
 # Local download bundles
 *.zip
